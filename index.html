@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pedir Canción</title>
+<style>
+body { font-family: Arial; background:#111; color:white; text-align:center; }
+input, button { padding:10px; margin:5px; width:80%; }
+button { background:#00ff99; border:none; font-size:16px; cursor:pointer; }
+</style>
+</head>
+<body>
+
+<h2>🎵 Pedí tu canción</h2>
+
+<form action="pedido.php" method="POST">
+<input type="text" name="song" placeholder="Ej: Queen - Bohemian Rhapsody" required>
+<button type="submit">Enviar Pedido</button>
+</form>
+
+</body>
+</html>
